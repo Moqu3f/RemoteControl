@@ -1,0 +1,62 @@
+﻿.circle-remote {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin: auto;
+}
+
+    .circle-remote button {
+        position: absolute;
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        font-size: 1.2rem;
+        font-weight: bold;
+        transition: transform 0.1s ease, background-color 0.1s ease;
+    }
+
+button {
+    touch-action: manipulation; /* каже браузеру — не вмикати zoom/double-tap */
+}
+
+button {
+    font-size: 16px; /* Safari не буде зумити */
+}
+
+    button:active {
+        transform: scale(0.9);
+    }
+
+.btn-up {
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.btn-down {
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.btn-left {
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.btn-right {
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.btn-center {
+    width: 80px;
+    height: 80px;
+}
